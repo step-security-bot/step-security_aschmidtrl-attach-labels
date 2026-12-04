@@ -1,5 +1,5 @@
 name: 'aschmidtrl-attach-labels'
-description: 'Attach labels to PRs or Issues Upgraded to Node20'
+description: 'Attach labels to PRs or Issues Upgraded to Node24'
 author: 'step-security'
 inputs:
   labels:
