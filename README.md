@@ -1,8 +1,7 @@
 [![StepSecurity Maintained Action](https://raw.githubusercontent.com/step-security/maintained-actions-assets/main/assets/maintained-action-banner.png)](https://docs.stepsecurity.io/actions/stepsecurity-maintained-actions)
 
-# Attach Labels
+# aschmidtrl-attach-labels
 [![CI][CI]][CI-status]
-[![Mergify Status][mergify-status]][mergify]
 
 A GitHub Action that attach label(s) to a PR or an Issue.
 This action extract the number from a pull request or issue by default. You don't need to specify the pull request number by `${{ github.event.pull_request.number }}` or `${{ github.event.issue.number }}` by your own.
@@ -13,7 +12,7 @@ Very simple!
 
 ```yml
       - name: Add labels
-        uses: step-security/attach-labels@v1
+        uses: step-security/aschmidtrl-attach-labels@v1
         with:
           labels: hello,bye
 ```
@@ -27,7 +26,7 @@ on: pull_request
 jobs:
   auto-merge:
     - name: Merge
-      uses: step-security/attach-labels@v1
+      uses: step-security/aschmidtrl-attach-labels@v1
       with: |
         hello
         bye
@@ -51,8 +50,5 @@ Nothing.
 [MIT](LICENSE)
 
 <!-- Badge links -->
-[CI]: https://github.com/step-security/attach-labels/workflows/build-test/badge.svg
-[CI-status]: https://github.com/step-security/attach-labels/actions?query=workflow%3Abuild-test
-
-[mergify]: https://mergify.io
-[mergify-status]: https://img.shields.io/endpoint.svg?url=https://gh.mergify.io/badges/step-security/attach-labels&style=flat
+[CI]: https://github.com/step-security/aschmidtrl-attach-labels/workflows/build-test/badge.svg
+[CI-status]: https://github.com/step-security/aschmidtrl-attach-labels/actions?query=workflow%3Abuild-test
